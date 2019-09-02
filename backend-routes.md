@@ -11,8 +11,8 @@
 * DELETE /api/session - log out
 ### posts
 * GET /api/posts - returns relevant posts
-* GET /api/posts/:id - returns posts
-* POST /api/posts - creates posts
+* GET /api/posts/:id - return posts
+* POST /api/posts - create post
 * PATCH /api/posts/:id - edit post
 * DELETE /api/posts/:id - remove post
 ### comments
