@@ -1,3 +1,6 @@
+Clone of Instagram
+
+
 [Schema](schema)  
 [States](states)  
 [Backend Routes](backend_routes)
