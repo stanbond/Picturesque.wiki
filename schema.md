@@ -81,4 +81,4 @@ created_at	|datetime	|not null
 updated_at	|datetime	|not null
 ________________________________________________________________________________
 ## If time permits BONUS:
-stories, DM's
+stories, DM's, hashtags
