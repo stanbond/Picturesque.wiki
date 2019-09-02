@@ -1,4 +1,4 @@
-# users
+# `users`
 
 |  Col. Name | Data Type  |  Dets. |
 |-----------|------------|-------|
@@ -11,12 +11,12 @@
 |updated_at | datetime	  |not null|
 
 
-`index on username, unique: true   `
-`index on email, unique: true  `    
+`index on username, unique: true`\
+`index on email, unique: true  `\
 `index on session_token, unique: true`
 _____________________________________________________________
 
-# posts
+# `posts`
 
 |  Col. Name | Data Type  |  Dets. |
 |-----------|------------|-------|
@@ -26,12 +26,12 @@ author_id	|integer	|not null, indexed, foreign key
 created_at	|datetime	|not null
 updated_at	|datetime	|not null
 
-`author_id references users`
-`index on author_id`
+`author_id references users`\
+`index on author_id`\
 `post belongs to an author`
 ___________________________________________________________________
 
-# likes
+# `likes`
 
 |  Col. Name | Data Type  |  Dets. |
 |-----------|------------|-------|
@@ -42,12 +42,12 @@ likeable_id	|integer	|not null, indexed, foreign key
 created_at	|datetime	|not null
 updated_at	|datetime	|not null
 
-`user_id references users`
-`photo_id references photo`
+`user_id references users`\
+`photo_id references photo`\
 `index on user_id`
 __________________________________________________________________________
 
-# comments
+# `comments`
 
 |  Col. Name | Data Type  |  Dets. |
 |-----------|------------|-------|
@@ -58,12 +58,12 @@ post_id	|integer	|not null, indexed, foreign key
 created_at	|datetime	|not null
 updated_at	|datetime	|not null
 
-`comment belongs to a user`
-`comment belongs to a post`
+`comment belongs to a user`\
+`comment belongs to a post`\
 `comment has many likes`
 ______________________________________________________________________________
 
-# follows
+# `follows`
 
 |  Col. Name | Data Type  |  Dets. |
 |-----------|------------|-------|
@@ -73,5 +73,7 @@ following_id	|integer	|not null, indexed
 created_at	|datetime	|not null
 updated_at	|datetime	|not null
 ________________________________________________________________________________
-## If time permits BONUS:
-stories, DM's, hashtags
+### If time permits BONUS:
+stories\
+DM's\
+hashtags
